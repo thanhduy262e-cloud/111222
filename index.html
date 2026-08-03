@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div id="hearts" aria-hidden="true"></div>
+
+  <main class="overlay">
+    <section class="card">
+      <header class="title">
+        <div class="cake">🎂</div>
+        <h1>Happy Birthday cưng ❤️</h1>
+        <p>Dear cưng</p>
+      </header>
+
+      <div class="divider"></div>
+      <p id="typing" class="typing" aria-live="polite"></p>
+
+      <div class="buttons">
+        <button id="giftBtn" type="button">🎁 Mở quà</button>
+        <button id="musicBtn" type="button">🎵 Bật nhạc</button>
+      </div>
+
+      <p id="audioStatus" class="audio-status" aria-live="polite"></p>
+
+      <section id="giftBox" class="gift-box hidden" aria-hidden="true">
+        <div class="gift-icon">🎁</div>
+        <h2>Chúc cưng sinh nhật vui vẻ ❤️</h2>
+        <img src="./images/gift-beer.jpg" alt="Món quà sinh nhật là các chai bia ướp lạnh">
+        <p>
+          Chúc cưng luôn mạnh khỏe, luôn xinh đẹp, luôn gặp nhiều may mắn
+          và sớm là của tôi hjhj!
+        </p>
+      </section>
+    </section>
+  </main>
+
+  <audio id="bgm" loop preload="metadata">
+    <source src="./music/happy-birthday.mp3" type="audio/mpeg">
+    <source src="./music/happy-birthday.wav" type="audio/wav">
+    Trình duyệt của bạn không hỗ trợ phát âm thanh.
+  </audio>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
